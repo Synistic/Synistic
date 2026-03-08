@@ -4,7 +4,7 @@ Started as a freelancer in 2019, joined [strayfe](https://strayfe.de) (gaming pe
 
 Projects I've worked on
 * [strayfe.de](https://strayfe.de) — Gaming peripherals E-Commerce
-* [snuffland.de](https://snuffland.de) — Niche E-Commerce for tobacco & lifestyle products
+* [snuffland.de](https://snuffland.de) — Niche E-Commerce for lifestyle products
 * [edumondi.de](https://edumondi.de) — Butler school & household staffing platform
 * [stade-energy.de](https://stade-energy.de) — Energy consulting (PV, heat pumps, audits)
 * [zwoeins.de](https://zwoeins.de) — Marketing agency for the German Mittelstand
